@@ -3,7 +3,7 @@ import { existsSync } from 'node:fs';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 import matter from 'gray-matter';
-import simpleGit from 'simple-git';
+import { simpleGit } from 'simple-git';
 
 const SHOWCASE_REPO = 'https://github.com/Regevba/fitme-showcase.git';
 const CACHE_DIR = path.resolve('.showcase-cache');
