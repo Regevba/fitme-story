@@ -33,7 +33,12 @@ test('buildMetadata() defaults og:image to /opengraph-image (not /og.png)', () =
   assert.equal(ogImages.length, 1, 'expected exactly 1 og:image');
 
   const firstImage = ogImages[0];
-  const url = typeof firstImage === 'string' ? firstImage : firstImage.url;
+  const url =
+    typeof firstImage === 'string'
+      ? firstImage
+      : firstImage instanceof URL
+        ? firstImage.href
+        : firstImage.url;
   assert.equal(
     url,
     `${SITE_BASE}/opengraph-image`,
@@ -72,7 +77,12 @@ test('buildMetadata() respects explicit image override', () => {
   const ogImages = meta.openGraph?.images;
   assert.ok(Array.isArray(ogImages));
   const firstImage = ogImages[0];
-  const url = typeof firstImage === 'string' ? firstImage : firstImage.url;
+  const url =
+    typeof firstImage === 'string'
+      ? firstImage
+      : firstImage instanceof URL
+        ? firstImage.href
+        : firstImage.url;
   assert.equal(url, customImage, 'explicit image override must be used');
 });
 

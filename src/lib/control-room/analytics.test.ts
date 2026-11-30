@@ -44,7 +44,7 @@ interface GtagCall {
   params: Record<string, unknown>;
 }
 
-type GlobalWithWindow = typeof globalThis & { window?: unknown };
+type GlobalWithWindow = { window?: unknown };
 
 function installMockWindow(gtagImpl?: (...args: unknown[]) => void): GtagCall[] {
   const calls: GtagCall[] = [];
@@ -55,16 +55,16 @@ function installMockWindow(gtagImpl?: (...args: unknown[]) => void): GtagCall[] 
   ) => {
     calls.push({ command, eventName, params });
   };
-  (globalThis as GlobalWithWindow).window = { gtag: gtagImpl ?? defaultImpl };
+  (globalThis as unknown as GlobalWithWindow).window = { gtag: gtagImpl ?? defaultImpl };
   return calls;
 }
 
 function installMockWindowWithoutGtag(): void {
-  (globalThis as GlobalWithWindow).window = {};
+  (globalThis as unknown as GlobalWithWindow).window = {};
 }
 
 function uninstallMockWindow(): void {
-  delete (globalThis as GlobalWithWindow).window;
+  delete (globalThis as unknown as GlobalWithWindow).window;
 }
 
 // ────────────────────────────────────────────────────────────────────────────

@@ -19,7 +19,7 @@ test('mergeFrontmatter preserves site-specific fields and updates upstream_sha',
   };
   const merged = mergeFrontmatter(upstream, existingSite, 'new-sha');
   assert.equal(merged.tier, 'flagship');
-  assert.equal(merged.persona_emphasis.hr, 'outcomes');
+  assert.equal((merged.persona_emphasis as { hr: string }).hr, 'outcomes');
   assert.equal(merged.title, 'Upstream title');
   assert.equal(merged.upstream_sha, 'new-sha');
 });

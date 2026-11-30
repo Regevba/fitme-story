@@ -12,21 +12,21 @@ const NOW = new Date('2026-06-22T00:00:00Z');
 describe('redisConfigured', () => {
   test('true with Upstash-native vars', () => {
     assert.equal(
-      redisConfigured({ UPSTASH_REDIS_REST_URL: 'u', UPSTASH_REDIS_REST_TOKEN: 't' } as NodeJS.ProcessEnv),
+      redisConfigured({ UPSTASH_REDIS_REST_URL: 'u', UPSTASH_REDIS_REST_TOKEN: 't' } as unknown as NodeJS.ProcessEnv),
       true,
     );
   });
   test('true with legacy KV vars', () => {
     assert.equal(
-      redisConfigured({ KV_REST_API_URL: 'u', KV_REST_API_TOKEN: 't' } as NodeJS.ProcessEnv),
+      redisConfigured({ KV_REST_API_URL: 'u', KV_REST_API_TOKEN: 't' } as unknown as NodeJS.ProcessEnv),
       true,
     );
   });
   test('false when token missing', () => {
-    assert.equal(redisConfigured({ UPSTASH_REDIS_REST_URL: 'u' } as NodeJS.ProcessEnv), false);
+    assert.equal(redisConfigured({ UPSTASH_REDIS_REST_URL: 'u' } as unknown as NodeJS.ProcessEnv), false);
   });
   test('false when nothing set', () => {
-    assert.equal(redisConfigured({} as NodeJS.ProcessEnv), false);
+    assert.equal(redisConfigured({} as unknown as NodeJS.ProcessEnv), false);
   });
 });
 

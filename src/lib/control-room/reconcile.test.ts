@@ -22,7 +22,7 @@ describe('reconcile', () => {
 
   test('detects features in static data missing from GitHub', () => {
     const result = reconcile({
-      githubIssues: [{ number: 99, title: 'Other Feature', labels: [], state: 'open' } as GitHubIssue],
+      githubIssues: [{ number: 99, title: 'Other Feature', labels: [], state: 'open' } as unknown as GitHubIssue],
       staticFeatures: [{ name: 'Training Tracking', phase: 'done' }],
       stateFiles: [],
     });
@@ -36,7 +36,7 @@ describe('reconcile', () => {
 
   test('detects GitHub issues not in static data', () => {
     const result = reconcile({
-      githubIssues: [{ number: 1, title: 'New Feature', labels: [], state: 'open' } as GitHubIssue],
+      githubIssues: [{ number: 1, title: 'New Feature', labels: [], state: 'open' } as unknown as GitHubIssue],
       staticFeatures: [],
       stateFiles: [],
     });
@@ -112,7 +112,7 @@ describe('reconcile', () => {
 
   test('detects state files without GitHub issues', () => {
     const result = reconcile({
-      githubIssues: [{ number: 99, title: 'Other Feature', labels: [], state: 'open' } as GitHubIssue],
+      githubIssues: [{ number: 99, title: 'Other Feature', labels: [], state: 'open' } as unknown as GitHubIssue],
       staticFeatures: [],
       stateFiles: [{ feature: 'new-feature', current_phase: 'research' }],
     });
@@ -126,7 +126,7 @@ describe('reconcile', () => {
 
   test('reports correct source counts', () => {
     const result = reconcile({
-      githubIssues: [{ number: 1, title: 'A', labels: [], state: 'open' } as GitHubIssue],
+      githubIssues: [{ number: 1, title: 'A', labels: [], state: 'open' } as unknown as GitHubIssue],
       staticFeatures: [
         { name: 'B', phase: 'backlog' },
         { name: 'C', phase: 'done' },

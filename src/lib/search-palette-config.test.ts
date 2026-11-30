@@ -17,10 +17,10 @@ import {
   openSearchPalette,
 } from './search-palette-config';
 
-type GlobalWithWindow = typeof globalThis & { window?: unknown };
+type GlobalWithWindow = { window?: unknown };
 
 afterEach(() => {
-  delete (globalThis as GlobalWithWindow).window;
+  delete (globalThis as unknown as GlobalWithWindow).window;
 });
 
 test('build → toJSON → loadJSON round-trip searches with the shared options', () => {
@@ -61,14 +61,14 @@ test('openSearchPalette is a no-op on the server (no window)', () => {
 
 test('openSearchPalette dispatches the open event in a browser-like env', () => {
   let fired = false;
-  (globalThis as GlobalWithWindow).window = {
+  (globalThis as unknown as GlobalWithWindow).window = {
     dispatchEvent: () => {
       fired = true;
       return true;
     },
   };
   // CustomEvent must exist for the dispatch path; stub minimally.
-  (globalThis as typeof globalThis & { CustomEvent?: unknown }).CustomEvent = class {
+  (globalThis as unknown as { CustomEvent?: unknown }).CustomEvent = class {
     constructor(public type: string) {}
   };
   openSearchPalette();
