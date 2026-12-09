@@ -1,6 +1,4 @@
 import type { Metadata } from 'next';
-import { GoogleAnalytics } from '@next/third-parties/google';
-import { SpeedInsights } from '@vercel/speed-insights/next';
 import { serif, sans } from './fonts';
 import { SiteHeader } from '@/components/SiteHeader';
 import { SiteFooter } from '@/components/SiteFooter';
@@ -40,14 +38,9 @@ export const metadata: Metadata = {
   },
 };
 
-// 2026-05-27 fix: `.trim()` defends against trailing whitespace in the env
-// var value. The deployed env had `G-XE4E1JGWRZ\n` (with embedded
-// newline), which Next.js Script-component-injected into the gtag/js URL
-// as `?id=G-XE4E1JGWRZ%0A`. Google rejected every event silently → GA4
-// Realtime + Reports showed 0 web sessions for ~6 days despite iOS app
-// events flowing fine into the same property. Discovered 2026-05-27
-// during DISCO Phase 1 P1.5 operator-verification check.
-const GA_ID = process.env.NEXT_PUBLIC_GA_ID?.trim();
+// 2026-12-08 PROJECT FREEZE: Google Analytics (<GoogleAnalytics>, NEXT_PUBLIC_GA_ID)
+// and Vercel <SpeedInsights> were removed to stop all data collection. To restore,
+// see FitTracker2 docs/setup/project-freeze-2026-12-08.md §5 step 2.
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
@@ -65,9 +58,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <SiteFooter />
           <SearchPalette />
         </PersonaProvider>
-        <SpeedInsights />
       </body>
-      {GA_ID ? <GoogleAnalytics gaId={GA_ID} /> : null}
     </html>
   );
 }

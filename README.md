@@ -4,6 +4,8 @@ Next.js 16 site that narrates the FitMe PM-framework evolution through a timelin
 
 Production: [fitme-story.vercel.app](https://fitme-story.vercel.app)
 
+> **🧊 PROJECT FROZEN (2026-12-08).** The site stays live on Vercel Hobby (free), but analytics (GA4 + Speed Insights) and the daily audit-log cron were removed, Upstash Redis was deleted, and the Control Room uses password-only sign-in (`UCC_AUTH_MODE=basic`). Full record + restart guide: [FitTracker2 `docs/setup/project-freeze-2026-12-08.md`](https://github.com/Regevba/FitTracker2/blob/main/docs/setup/project-freeze-2026-12-08.md).
+
 > **Latest at v7.10 (GATE_COVERAGE_ZERO observability + field-rename closure, shipped 2026-06-10):**
 >
 > - **Meta-layer observability hardening** (no new product-facing gates). `GATE_COVERAGE_ZERO` gained a **0-candidate mis-wire detector** (a gate in the F17 index with `candidates==checked==skipped==0` runs but never reaches a candidate); three cycle-time checks (`BROKEN_PR_CITATION` / `CASE_STUDY_MISSING_TIER_TAGS` / `PATTERN_SKILL_UNMAPPED`) now emit `mode="cycle"` coverage so the meta-check can watch them. Observed-patterns **#24** codifies the field-rename silent-pass in a READER/INDEX — two fixed (`cu_v2` top-level-vs-legacy `complexity.cu_version`, post-v6 fully-adopted 3→6; `w9.auto_isolate` `ts`-vs-`timestamp`). Plus a **second what-if self-test** across every layer (iOS build + 672 tests, ai-engine 34/34, web 286/289, framework 0 findings) that fixed verify-local dep-skip ergonomics, and **T10** — the AI golden-set eval harness (the FitMe AI is *deterministic*, so a deterministic golden set is a hard PR gate: 24 cases, ai-engine suite 60 pass). Predecessor: v7.9 promotion (3 advisory gates → enforced, shipped 2026-05-21).
