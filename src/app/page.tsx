@@ -37,7 +37,7 @@ export default function HomePage() {
         </h2>
         <div className="space-y-4 font-sans text-[var(--color-neutral-700)] dark:text-[var(--color-neutral-300)] leading-relaxed max-w-[var(--measure-body)] mx-auto">
           <p>
-            FitMe is a personal project — an iOS app I built to track my own fitness and wellbeing
+            FitMe is a personal learning project — an iOS app I built with OpenAI Codex and Claude Code to track my own fitness and wellbeing
             the way I wanted: fast, privacy-first, and entirely owned by the person using it. Data
             stays on-device by default, analysis happens locally when possible, and no health signal
             gets silently shipped to a cloud AI. The interesting part isn&apos;t the app. It&apos;s
@@ -52,8 +52,11 @@ export default function HomePage() {
             the calibration discipline applied to itself, codified in honesty-ledger entry FT2-FH-003.
           </p>
           <p>
-            This site is the guided tour of that process. All docs are from real shipped work. All
-            metrics are measured, not estimated. The regressions are as public as the successes.
+            This site is the guided tour of that process. I worked on it from February to October
+            2026 and it is now closed: the app was never released and has no users. The docs describe
+            work that was actually built and tested. Early metrics are estimates from commit
+            timestamps; later ones were recorded automatically. The regressions are as public as the
+            successes.
           </p>
         </div>
       </section>

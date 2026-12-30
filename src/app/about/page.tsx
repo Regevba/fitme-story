@@ -21,7 +21,8 @@ export default function AboutPage() {
             Disclaimer
           </p>
           <p>
-            This is an experiment. Everything on this site — the framework, the case
+            This is a closed personal experiment, built from February to October 2026 with OpenAI
+            Codex and Claude Code. The app was never released and has no users. Everything on this site — the framework, the case
             studies, the audits, the metrics, the app itself — was built to teach
             myself what working with AI on real product development actually feels
             like, from first sketch to last commit. The goal was the learning; the

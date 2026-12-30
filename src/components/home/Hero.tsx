@@ -9,11 +9,7 @@ export function Hero() {
         href="/framework"
         className="inline-flex items-center gap-2 px-3 py-1 mb-6 rounded-full text-xs font-sans font-medium bg-[var(--color-brand-indigo)]/10 text-[var(--color-brand-indigo)] hover:bg-[var(--color-brand-indigo)]/15 transition-colors"
       >
-        <span className="relative flex h-2 w-2">
-          <span className="absolute inline-flex h-full w-full rounded-full bg-[var(--color-brand-indigo)] opacity-75 motion-safe:animate-ping" />
-          <span className="relative inline-flex h-2 w-2 rounded-full bg-[var(--color-brand-indigo)]" />
-        </span>
-        v7.10 shipped — GATE_COVERAGE_ZERO observability + T14/F16 enforced
+        Final framework version: v7.10
       </Link>
       <p className="font-sans text-xs uppercase tracking-[0.08em] text-[var(--color-neutral-500)] font-semibold">
         A worked example of building software differently
@@ -22,8 +18,9 @@ export function Hero() {
         How <span className="text-[var(--color-brand-indigo)]">/pm-flow</span> became a framework, and grew up alongside a fitness app.
       </h1>
       <p className="mt-5 font-sans text-base text-[var(--color-neutral-600)] dark:text-[var(--color-neutral-400)] max-w-[var(--measure-narrow)] mx-auto leading-relaxed">
-        I&apos;m Regev — an iOS developer building FitMe, a privacy-first fitness app. To stop
-        shipping fast-and-wrong, I wrote one command that enforced research, planning, testing, and
+        I&apos;m Regev. FitMe was my personal learning project: a privacy-first fitness app I built
+        with OpenAI Codex and Claude Code, to learn how to plan and run product work with AI. To stop
+        building fast and wrong, I wrote one command that enforced research, planning, testing, and
         learning. It grew into a measurable framework. This site is the guided tour.
       </p>
       <HeroSubtitle />

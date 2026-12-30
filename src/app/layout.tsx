@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { serif, sans } from './fonts';
 import { SiteHeader } from '@/components/SiteHeader';
+import { ProjectStatusNote } from '@/components/ProjectStatusNote';
 import { SiteFooter } from '@/components/SiteFooter';
 import { SearchPalette } from '@/components/SearchPalette';
 import { PersonaProvider } from '@/lib/persona-context';
@@ -54,6 +55,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         </a>
         <PersonaProvider>
           <SiteHeader />
+          <ProjectStatusNote />
           <main id="main" className="flex-1">{children}</main>
           <SiteFooter />
           <SearchPalette />
