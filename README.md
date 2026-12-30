@@ -4,6 +4,8 @@ Next.js 16 site that narrates the FitMe PM-framework evolution through a timelin
 
 Production: [fitme-story.vercel.app](https://fitme-story.vercel.app)
 
+> **Status: closed.** FitMe is a personal learning project by Regev Barak, built with OpenAI Codex and Claude Code from February to October 2026. The app was never released and has no users. In these documents, "shipped" means finished and merged into the code.
+>
 > **🧊 PROJECT FROZEN (2026-12-08).** The site stays live on Vercel Hobby (free), but analytics (GA4 + Speed Insights) and the daily audit-log cron were removed, Upstash Redis was deleted, and the Control Room uses password-only sign-in (`UCC_AUTH_MODE=basic`). Full record + restart guide: [FitTracker2 `docs/setup/project-freeze-2026-12-08.md`](https://github.com/Regevba/FitTracker2/blob/main/docs/setup/project-freeze-2026-12-08.md).
 
 > **Latest at v7.10 (GATE_COVERAGE_ZERO observability + field-rename closure, shipped 2026-06-10):**

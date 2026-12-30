@@ -6,15 +6,17 @@ upstream_sha: a70b0fd6bb3e66e85a6f0b0941bfbdd739fb361a
 ---
 # FitMe Engineering Showcase
 
-> How a solo developer built and measured an AI-orchestrated product management framework across 115 tracked features (112 complete) — from v1.0 through hardware-aware dispatch (v7.0), the 72h integrity cycle (v7.1), the Data Integrity Framework (v7.5), Mechanical Enforcement (v7.6), Validity Closure (v7.7), the v7.9 promotion release, and v7.10 GATE_COVERAGE_ZERO observability.
+> **Status: closed.** FitMe is a personal learning project by Regev Barak, built with OpenAI Codex and Claude Code from February to October 2026. The app was never released and has no users. In these documents, "shipped" means finished and merged into the code.
+
+> How one person built and measured an AI-orchestrated product management framework across 115 tracked features (112 complete) — from v1.0 through hardware-aware dispatch (v7.0), the 72h integrity cycle (v7.1), the Data Integrity Framework (v7.5), Mechanical Enforcement (v7.6), Validity Closure (v7.7), the v7.9 promotion release, and v7.10 GATE_COVERAGE_ZERO observability.
 
 ---
 
 ## What This Is
 
-FitMe is an iOS fitness app that unifies training, nutrition, recovery, and body composition into a single privacy-first experience. But the interesting part isn't the app — it's **how it was built**.
+FitMe is an unreleased iOS fitness app that unifies training, nutrition, recovery, and body composition into a single privacy-first experience. But the interesting part isn't the app — it's **how it was built**.
 
-Over the course of building FitMe, I developed an AI-assisted product management framework that has evolved through many major versions (v2.0, v3.0, v4.x, v5.x, v6.0, v7.0, v7.1, v7.5, v7.6, v7.7, v7.8.x, v7.9, v7.9.1, v7.10). Each version added capabilities — caching, evaluation layers, parallel execution, hardware-aware dispatch, integrity cycle, write-time gates, mechanical enforcement, validity closure, branch isolation, cross-repo state sync, gate-coverage observability — and each was measured against the last. The result is the following dataset: **115 tracked features (112 complete) shipped through the same framework, with honest documentation of both improvements and regressions, and an explicit inventory of the 4 mechanically unclosable Class B gaps the framework cannot enforce by design (v7.7 closed 1 of the original 5 — the cache_hits writer-path).**
+Over the course of building FitMe, I developed an AI-assisted product management framework that has evolved through many major versions (v2.0, v3.0, v4.x, v5.x, v6.0, v7.0, v7.1, v7.5, v7.6, v7.7, v7.8.x, v7.9, v7.9.1, v7.10). Each version added capabilities — caching, evaluation layers, parallel execution, hardware-aware dispatch, integrity cycle, write-time gates, mechanical enforcement, validity closure, branch isolation, cross-repo state sync, gate-coverage observability — and each was measured against the last. The result is the following dataset: **115 tracked features (112 complete) built through the same framework, with honest documentation of both improvements and regressions, and an explicit inventory of the 4 mechanically unclosable Class B gaps the framework cannot enforce by design (v7.7 closed 1 of the original 5 — the cache_hits writer-path).**
 
 This repository contains the curated documentation from that process. No source code — just the thinking, the measurements, and the lessons learned.
 
@@ -24,7 +26,7 @@ This repository contains the curated documentation from that process. No source 
 
 | Metric | Value |
 |---|---|
-| Features shipped | 115 tracked, 112 complete (through the PM framework) |
+| Features built | 115 tracked, 112 complete (through the PM framework) |
 | Framework versions | v2.0 → v7.10 |
 | Serial velocity improvement | ~5.6x (measured in min/CU) |
 | Parallel throughput | 12.4x vs baseline (4 features in 54 minutes) |
@@ -91,9 +93,9 @@ Most engineering portfolios show finished code. This one shows **the process tha
 
 ## About
 
-Built by **Regev Barak**, iOS developer. FitMe started as a school project and evolved into a framework research platform. Everything documented here is from real shipped work — not hypotheticals or toy examples.
+Built by **Regev Barak** as a personal learning project, to learn how to plan and run product work with AI. It evolved into a framework research platform. Everything documented here was actually built and tested, but the app was never released and has no users.
 
-The AI-assisted development used Claude (Anthropic) across multiple sessions, with the PM framework orchestrating the workflow. The framework itself is the subject of several case studies in this repo.
+The AI-assisted development used OpenAI Codex and Claude Code (Anthropic) across multiple sessions, with the PM framework orchestrating the workflow. The framework itself is the subject of several case studies in this repo.
 
 ---
 

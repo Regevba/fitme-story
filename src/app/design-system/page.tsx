@@ -179,8 +179,8 @@ export default function DesignSystemPage() {
         <h1 className="font-serif text-[length:var(--text-display-lg)]">The design system</h1>
         <p className="mt-4 text-xl text-[var(--color-neutral-700)] dark:text-[var(--color-neutral-300)]">
           Two systems, one story — the iOS app and the framework story site share the same 13 UX
-          foundations, ~125 semantic tokens, and CI-enforced compliance. The iOS app proves the
-          system in production. This site is the public observable surface.
+          foundations, ~125 semantic tokens, and CI-enforced compliance. The iOS app puts the
+          system to work. This site is the public observable surface.
         </p>
       </header>
 
@@ -291,10 +291,10 @@ export default function DesignSystemPage() {
         </div>
       </section>
       <section id="live-app" className="mt-16 scroll-mt-24">
-        <h2 className="font-serif text-2xl mb-3">Live app — daily use with mock data</h2>
+        <h2 className="font-serif text-2xl mb-3">App screens with mock data</h2>
         <p className="max-w-[var(--measure-body)] text-sm font-sans text-[var(--color-neutral-600)] dark:text-[var(--color-neutral-400)]">
           Four screens from the daily flow, captured against a seeded test profile so the data is
-          realistic without exposing real users. Same tokens, same components, same metric-tile
+          realistic; the app has no users. Same tokens, same components, same metric-tile
           grammar carried from onboarding into Home, Training, Session-Complete, and Nutrition.
         </p>
         <div className="mt-8 grid gap-6 md:grid-cols-2">

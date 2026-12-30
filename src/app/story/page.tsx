@@ -59,10 +59,11 @@ export default async function StoryPage() {
         data-story-section="today"
         className="page-shell section-padding-x py-16 text-center"
       >
-        <h2 className="font-serif text-[length:var(--text-display-md)]">Where it is today</h2>
+        <h2 className="font-serif text-[length:var(--text-display-md)]">Where it ended up</h2>
         <p className="mt-4 font-sans text-[var(--color-neutral-700)] dark:text-[var(--color-neutral-300)] max-w-[var(--measure-body)] mx-auto leading-relaxed">
-          Sixteen features shipped, eight framework versions, a public audit trail, and a living
-          design system — all documented, including the regressions. Pick a thread:
+          I closed the project in October 2026, without releasing the app. What remains is sixteen
+          features built, eight framework versions, a public audit trail, and a design system — all
+          documented, including the regressions. Pick a thread:
         </p>
         <div className="mt-8 flex flex-wrap justify-center gap-3 font-sans text-sm">
           <Link

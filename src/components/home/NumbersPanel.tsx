@@ -11,8 +11,8 @@ const NUMBERS: { value: string; labels: Record<PersonaKey, string> }[] = [
   {
     value: '16',
     labels: {
-      default: 'features shipped',
-      hr: 'shipping outcomes',
+      default: 'features built',
+      hr: 'features completed',
       pm: 'tracked features',
       dev: 'features in the dataset',
       academic: 'normalized data points',
@@ -32,7 +32,7 @@ const NUMBERS: { value: string; labels: Record<PersonaKey, string> }[] = [
     value: '5.6×',
     labels: {
       default: 'serial speedup',
-      hr: 'faster shipping',
+      hr: 'faster development',
       pm: 'lifecycle speedup',
       dev: 'serial min/CU reduction',
       academic: 'velocity improvement (normalized)',

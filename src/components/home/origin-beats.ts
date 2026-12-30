@@ -14,13 +14,13 @@ export interface OriginBeat {
 
 export const ORIGIN_BEATS: OriginBeat[] = [
   {
-    title: 'This started as a personal project.',
+    title: 'This started as a personal learning project.',
     body: "I wanted a faster, simpler way to track my own fitness and wellbeing — and to keep that data private, on-device, and mine. What grew out of it was bigger than the app.",
     visual: { kind: 'lucide', icon: 'Smartphone' },
   },
   {
     title: 'Building the app kept surfacing the same planning mistakes.',
-    body: "Missed edge cases. Skipped research. Ship-first-measure-later. I was fast and wrong, a lot.",
+    body: "Missed edge cases. Skipped research. Build-first-measure-later. I was fast and wrong, a lot.",
     visual: { kind: 'lucide', icon: 'RefreshCw' },
   },
   {
@@ -44,7 +44,7 @@ export const ORIGIN_BEATS: OriginBeat[] = [
     visual: { kind: 'metric', value: '17', label: 'chip profiles' },
   },
   {
-    title: '16 features shipped. All documented. All honest — even the failures.',
+    title: '16 features built. All documented. All honest — even the failures.',
     body: "185 audit findings, 12 critical, published in a public showcase repo. No triumphant narrative without the regressions.",
     visual: { kind: 'metric', value: '185', label: 'audit findings' },
   },

@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import type { ComponentType, SVGProps } from 'react';
-import { Mail, FileText, Lock } from 'lucide-react';
+import { Mail, Lock } from 'lucide-react';
 
 // lucide-react dropped its brand glyphs, so GitHub + LinkedIn ship as small
 // inline SVGs (official simple-icons paths, currentColor) alongside the
@@ -50,15 +50,13 @@ interface ConnectLink {
   href: string;
   label: string;
   icon: ComponentType<SVGProps<SVGSVGElement>>;
-  /** External (new tab) vs. a same-tab mailto/download. */
+  /** External (new tab) vs. a same-tab mailto. */
   external?: boolean;
-  download?: boolean;
 }
 
 const CONNECT: ConnectLink[] = [
   { href: 'mailto:Regev.ba@gmail.com', label: 'Email', icon: Mail },
   { href: 'https://www.linkedin.com/in/regev-barak/', label: 'LinkedIn', icon: LinkedinIcon, external: true },
-  { href: '/resume.pdf', label: 'Résumé', icon: FileText, download: true },
   { href: 'https://github.com/Regevba', label: 'GitHub', icon: GithubIcon, external: true },
 ];
 
@@ -120,12 +118,11 @@ export function SiteFooter() {
           <nav aria-label="Connect">
             <h2 className={headingClass}>Connect</h2>
             <ul className="mt-4 space-y-2.5 text-sm">
-              {CONNECT.map(({ href, label, icon: Icon, external, download }) => (
+              {CONNECT.map(({ href, label, icon: Icon, external }) => (
                 <li key={href}>
                   <a
                     href={href}
                     {...(external ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
-                    {...(download ? { download: true } : {})}
                     className={`inline-flex items-center gap-2 ${linkClass}`}
                   >
                     <Icon className="h-4 w-4 shrink-0" />

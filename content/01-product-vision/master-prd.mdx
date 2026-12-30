@@ -8,7 +8,9 @@ upstream_sha: a70b0fd6bb3e66e85a6f0b0941bfbdd739fb361a
 
 ## Context
 
-This is the master product requirements document for FitMe, an iPhone-first fitness app that replaces separate training, nutrition, and recovery apps with a single privacy-first experience. The document covers product strategy, competitive positioning, and a full feature inventory across 11 product areas. It is a living document that has evolved through three major versions as the product shipped.
+> **Status: closed, never released.** The strategy, launch phases, and targets below were planning exercises for a personal learning project. The app has no users. "Built" means finished and merged into the code.
+
+This is the master product requirements document for FitMe, an iPhone-first fitness app that replaces separate training, nutrition, and recovery apps with a single privacy-first experience. The document covers product strategy, competitive positioning, and a full feature inventory across 11 product areas. It is a living document that has evolved through three major versions as the app was built.
 
 ---
 
@@ -107,7 +109,7 @@ Serious fitness enthusiasts use 3-5 separate apps to track their training, nutri
 
 | Platform | Priority | Timeline |
 |----------|----------|----------|
-| iPhone (iOS 17+) | P0 | Shipped |
+| iPhone (iOS 17+) | P0 | Built |
 | Android (Pixel-first) | P1 | Post-Apple closure (8-12 week estimate) |
 | Apple Watch | P2 | Post-Android |
 | iPad / macOS | P3 | Future |
@@ -121,17 +123,17 @@ FitMe ships 11 product areas. Rather than reproducing every requirement, the tab
 
 | Feature Area | Status | Key Capabilities | Differentiator |
 |---|---|---|---|
-| **Training Tracking** | Shipped | 87 exercises, RPE logging, PR detection, rest timer, progressive overload, cardio with HR zones | Session-by-session comparison with ghost rows |
-| **Nutrition Logging** | Shipped | Macro tracking, smart label parsing, meal templates, supplement streaks, dynamic calorie targets | Phase-based adaptive targets tied to body composition goals |
-| **Recovery and Biometrics** | Shipped | HealthKit auto-import, manual entry, HRV/RHR/sleep tracking, readiness scoring | Multi-source readiness formula (see [readiness-score-formula.md](readiness-score-formula.md)) |
-| **Home / Today Screen** | Shipped | Animated info strip, progress orb, 5-page readiness card, status dots | Single-glance daily command center answering "What should I do today?" |
-| **Stats / Progress Hub** | Shipped | 18 metrics, 5 time periods, multi-chart types, data source attribution | Coverage summary with source badges (Watch, Scale, Manual, HealthKit) |
-| **Authentication** | Shipped | Apple Sign In, passkeys/WebAuthn, email/password, biometric lock | Post-login biometric lock with Secure Enclave key protection |
-| **Settings** | Shipped | 5 category groups, unit system, appearance, sync status, customizable thresholds | Readiness threshold and Zone 2 HR range configuration |
-| **Data and Sync** | Shipped | AES-256-GCM encryption, CloudKit + Supabase sync, zero-knowledge architecture | Servers store only `.ftenc` ciphertext --- never see raw health data |
-| **AI / Cohort Intelligence** | Shipped | 3-tier pipeline, 4 recommendation segments, privacy-preserving bands, k-anonymity | Federated AI with k=50 minimum cohort size (see [ai-engine.md](ai-engine.md)) |
-| **Design System** | Shipped | 90+ semantic tokens, 13 reusable components, token pipeline with CI gate | Three-tier architecture: primitives, semantic tokens, component consumption |
-| **Onboarding** | Shipped | Welcome, goal setup, profile capture, consent framing, HealthKit permission, skip option | Permission requests with context, not blind system prompts |
+| **Training Tracking** | Built | 87 exercises, RPE logging, PR detection, rest timer, progressive overload, cardio with HR zones | Session-by-session comparison with ghost rows |
+| **Nutrition Logging** | Built | Macro tracking, smart label parsing, meal templates, supplement streaks, dynamic calorie targets | Phase-based adaptive targets tied to body composition goals |
+| **Recovery and Biometrics** | Built | HealthKit auto-import, manual entry, HRV/RHR/sleep tracking, readiness scoring | Multi-source readiness formula (see [readiness-score-formula.md](readiness-score-formula.md)) |
+| **Home / Today Screen** | Built | Animated info strip, progress orb, 5-page readiness card, status dots | Single-glance daily command center answering "What should I do today?" |
+| **Stats / Progress Hub** | Built | 18 metrics, 5 time periods, multi-chart types, data source attribution | Coverage summary with source badges (Watch, Scale, Manual, HealthKit) |
+| **Authentication** | Built | Apple Sign In, passkeys/WebAuthn, email/password, biometric lock | Post-login biometric lock with Secure Enclave key protection |
+| **Settings** | Built | 5 category groups, unit system, appearance, sync status, customizable thresholds | Readiness threshold and Zone 2 HR range configuration |
+| **Data and Sync** | Built | AES-256-GCM encryption, CloudKit + Supabase sync, zero-knowledge architecture | Servers store only `.ftenc` ciphertext --- never see raw health data |
+| **AI / Cohort Intelligence** | Built | 3-tier pipeline, 4 recommendation segments, privacy-preserving bands, k-anonymity | Federated AI with k=50 minimum cohort size (see [ai-engine.md](ai-engine.md)) |
+| **Design System** | Built | 90+ semantic tokens, 13 reusable components, token pipeline with CI gate | Three-tier architecture: primitives, semantic tokens, component consumption |
+| **Onboarding** | Built | Welcome, goal setup, profile capture, consent framing, HealthKit permission, skip option | Permission requests with context, not blind system prompts |
 
 ---
 
@@ -141,13 +143,13 @@ FitMe ships 11 product areas. Rather than reproducing every requirement, the tab
 
 | Requirement | Status |
 |-------------|--------|
-| Encryption at rest (AES-256-GCM) | Shipped |
-| Zero-knowledge sync (servers store only ciphertext) | Shipped |
-| Biometric-gated keys (Secure Enclave P-256) | Shipped |
-| GDPR Article 5 compliance (data minimization) | Shipped |
-| GDPR Article 17 (right to erasure) | Shipped |
-| GDPR Article 20 (data portability) | Shipped |
-| Memory-only session tokens | Shipped |
+| Encryption at rest (AES-256-GCM) | Built |
+| Zero-knowledge sync (servers store only ciphertext) | Built |
+| Biometric-gated keys (Secure Enclave P-256) | Built |
+| GDPR Article 5 compliance (data minimization) | Built |
+| GDPR Article 17 (right to erasure) | Built |
+| GDPR Article 20 (data portability) | Built |
+| Memory-only session tokens | Built |
 
 ### Performance Targets
 
@@ -162,9 +164,9 @@ FitMe ships 11 product areas. Rather than reproducing every requirement, the tab
 
 | Requirement | Status |
 |-------------|--------|
-| WCAG AA contrast (4.6:1+ on all text) | Shipped |
-| Reduce Motion support | Shipped |
-| Minimum 44pt tap targets | Shipped |
+| WCAG AA contrast (4.6:1+ on all text) | Built |
+| Reduce Motion support | Built |
+| Minimum 44pt tap targets | Built |
 | Dynamic Type | Partial |
 | VoiceOver labels | Partial |
 
